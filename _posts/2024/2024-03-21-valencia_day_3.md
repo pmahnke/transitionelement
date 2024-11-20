@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "València  Day 3"
+title: "València - Day 3"
 permalink: /archives/2024/03/2024-03-21-valencia_day_3.html
 commentfile: 2024-03-21-valencia_day_3
 category: travel
@@ -10,18 +10,9 @@ excerpt: |
   After two days of festivals, we decided it was time to figure our food markets and shops, find the pool and where Angela’s language school is for her week of Spanish classes.
 ---
 
-|            |                                                              |
-| ---------- | ------------------------------------------------------------ | ----------------------------- |
-| **Stayed** |  |
-| **Ate**    | _Lunch_                                                      |          |
-|            | _Dinner_                                                     |          |
-| **Travel** | _Flying_                                                     |          |
-|            | _Train_                                                      |          |
-|            | _Walking_                                                    |          |
+After two days of festivals, we decided it was time to figure our food markets and shops, find the pool for me and where Angela’s language school is for her week of Spanish classes.
 
-
-After two days of festivals, we decided it was time to figure our food markets and shops, find the pool and where Angela’s language school is for her week of Spanish classes.
-
+The central market is huge, pretty and close to us. We definitely plan to use it. The pool is also fairly close, in an old power plant. It is small, but looks fine.
 
 <ul class="slides">
     <input type="radio" name="radio-btn" id="img-1" checked="checked" />
@@ -107,7 +98,4 @@ After two days of festivals, we decided it was time to figure our food markets a
       <label for="img-7" class="nav-dot" id="img-dot-7"></label>
 
 </li>
-</ul>        
-             
-
-		
+</ul>
