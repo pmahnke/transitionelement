@@ -22,6 +22,8 @@ exclude:
     - check_images.pl
     - clean-up-images.pl
     - image_resizer.pl
+    - clean-up-images.sh
+    - bin/
 
 # gems
 plugins:
