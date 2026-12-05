@@ -6,6 +6,8 @@ commentfile: 2006-04-26-the_power_of_ad
 image: "/assets/images/subwaylogo.jpg"
 category: of interest
 date: 2006-04-26 14:05:54
+excerpt: |
+  A man behind me at a Subway in Leamington Spa, just out of prison, and the surprising power of advertising.
 ---
 
 Today I was in the queue at a Subway in Leamington Spa. In front of me were two young men, about 17 years old, wearing sweats and hoodies (hooded sweatshirts).

@@ -6,6 +6,8 @@ commentfile: 2010-11-07-book_the_revers
 image: "/assets/images/1409118304.jpg"
 category: culture
 date: 2010-11-07 11:36:03
+excerpt: |
+  A short reading note on The Reversal, rated 4 out of 5 stars.
 ---
 
 

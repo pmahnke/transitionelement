@@ -6,6 +6,8 @@ commentfile: 2010-02-16-book_gone_tomor
 image: "/assets/images/059306402X.jpg"
 category: culture
 date: 2010-02-16 08:35:19
+excerpt: |
+  A short reading note on Gone Tomorrow, rated 3 out of 5 stars.
 ---
 
 

@@ -6,6 +6,8 @@ commentfile: 2005-11-23-tasting_notes_r_1
 image: "/assets/images/puregold.jpg"
 category: on food & drink
 date: 2005-11-23 19:22:51
+excerpt: |
+  Tasting notes on Pure Gold Ale (4.8%) from Itchen Valley, rated 4½ out of 5: very hoppy and strong with some citrus.
 ---
 
 **Pure Gold Ale**

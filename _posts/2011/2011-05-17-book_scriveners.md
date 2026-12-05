@@ -6,6 +6,8 @@ commentfile: 2011-05-17-book_scriveners
 image: "/assets/images/1407115219.jpg"
 category: culture
 date: 2011-05-17 08:57:47
+excerpt: |
+  A short reading note on Scrivener's Moon, rated 3 out of 5 stars.
 ---
 
 

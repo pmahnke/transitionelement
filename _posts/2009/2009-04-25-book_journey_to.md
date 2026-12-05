@@ -6,6 +6,8 @@ commentfile: 2009-04-25-book_journey_to
 image: "/assets/images/0714541397.jpg"
 category: culture
 date: 2009-04-25 21:05:17
+excerpt: |
+  A short reading note on Journey to the End of the Night, rated 5 out of 5 stars.
 ---
 
 

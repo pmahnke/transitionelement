@@ -6,6 +6,8 @@ commentfile: 2008-01-21-book_one_shot
 image: "/assets/images/0553815865.jpg"
 category: culture
 date: 2008-01-21 22:07:33
+excerpt: |
+  A short reading note on One Shot, rated 3½ out of 5 stars.
 ---
 
 

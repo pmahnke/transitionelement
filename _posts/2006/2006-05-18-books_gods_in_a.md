@@ -6,6 +6,8 @@ commentfile: 2006-05-18-books_gods_in_a
 image: "/assets/images/godsinalabama-thumb.jpg"
 category: culture
 date: 2006-05-18 13:01:47
+excerpt: |
+  A short reading note on Gods in Alabama, rated 4½ out of 5 stars.
 ---
 
 

@@ -5,6 +5,8 @@ permalink: /archives/2010/12/some_perl_mimel.html
 commentfile: 2010-12-03-some_perl_mimel
 category: on technology
 date: 2010-12-03 20:43:03
+excerpt: |
+  A Perl MIME::Lite recipe for sending HTML email with embedded images so they show without the recipient downloading them.
 ---
 
 At some point, you have been sent an HTML email with images that are still on the server. Most email clients will not download the images automatically, unless the sender is in your address book or been white-listed somehow. You either get:

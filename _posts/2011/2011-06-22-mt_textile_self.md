@@ -5,6 +5,8 @@ permalink: /archives/2011/06/mt_textile_self.html
 commentfile: 2011-06-22-mt_textile_self
 category: on technology
 date: 2011-06-22 22:49:21
+excerpt: |
+  Fixing a SelfLoader and Textile2 error that stopped Movable Type 3.38 publishing after CPAN updates.
 ---
 
 Today I did some general CPAN updates. Everything went fine, I thought, but when I attempted to publish a post to this blog with Movable Type 3.38, I kept getting this error:

@@ -6,6 +6,8 @@ commentfile: 2008-02-27-book_trunk_musi
 image: "/assets/images/0312941919.jpg"
 category: culture
 date: 2008-02-27 21:35:17
+excerpt: |
+  A short reading note on Trunk Music, rated 4 out of 5 stars.
 ---
 
 

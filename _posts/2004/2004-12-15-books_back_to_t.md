@@ -5,6 +5,8 @@ permalink: /archives/2004/12/books_back_to_t.html
 commentfile: 2004-12-15-books_back_to_t
 category: culture
 date: 2004-12-15 10:37:31
+excerpt: |
+  Back to the Garden by my late uncle Geoffrey Ross, a book I started and then put down.
 ---
 
 **Back to the Garden**

@@ -6,6 +6,8 @@ commentfile: 2008-04-11-book_the_heart
 image: "/assets/images/0099479338.jpg"
 category: culture
 date: 2008-04-11 21:21:00
+excerpt: |
+  A short reading note on The Heart of a Dog, rated 4½ out of 5 stars.
 ---
 
 

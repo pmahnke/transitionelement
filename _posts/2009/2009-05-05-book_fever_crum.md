@@ -6,6 +6,8 @@ commentfile: 2009-05-05-book_fever_crum
 image: "/assets/images/1407102427.jpg"
 category: culture
 date: 2009-05-05 15:15:02
+excerpt: |
+  A short reading note on Fever Crumb, rated 4 out of 5 stars.
 ---
 
 

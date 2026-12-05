@@ -6,6 +6,8 @@ commentfile: 2010-08-28-book_wolf_hall
 image: "/assets/images/0007230206.jpg"
 category: culture
 date: 2010-08-28 14:22:50
+excerpt: |
+  A short reading note on Wolf Hall, rated 4 out of 5 stars.
 ---
 
 

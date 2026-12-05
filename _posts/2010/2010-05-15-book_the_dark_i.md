@@ -6,6 +6,8 @@ commentfile: 2010-05-15-book_the_dark_i
 image: "/assets/images/0141323558.jpg"
 category: culture
 date: 2010-05-15 15:20:53
+excerpt: |
+  A short reading note on The Dark is Rising, rated 4 out of 5 stars.
 ---
 
 

@@ -6,6 +6,8 @@ commentfile: 2010-06-13-book_dissolutio
 image: "/assets/images/0330450794.jpg"
 category: culture
 date: 2010-06-13 15:32:12
+excerpt: |
+  A short reading note on Dissolution, rated 5 out of 5 stars.
 ---
 
 

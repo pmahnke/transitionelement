@@ -7,6 +7,7 @@ image: "/assets/images/0345535421.jpg"
 category: culture
 date: 2012-03-14 20:55:28
 excerpt: |
+  A short reading note on A Clash of Kings HBO Tie-In Edition, rated 4 out of 5 stars.
 ---
 
 

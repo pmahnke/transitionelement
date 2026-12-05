@@ -6,6 +6,8 @@ commentfile: 2009-04-24-book_a_darkling
 image: "/assets/images/006089055X.jpg"
 category: culture
 date: 2009-04-24 14:50:52
+excerpt: |
+  A short reading note on A Darkling Plain, rated 5 out of 5 stars.
 ---
 
 

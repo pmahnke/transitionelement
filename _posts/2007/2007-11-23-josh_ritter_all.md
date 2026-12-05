@@ -6,6 +6,8 @@ commentfile: 2007-11-23-josh_ritter_all
 image: "/assets/images/josh_ritter_sbe.jpg"
 category: culture
 date: 2007-11-23 12:01:31
+excerpt: |
+  Josh Ritter, from an unplanned first sighting at the Cambridge Folk Festival in 2004 to a grown-up artist.
 ---
 
 It was foolish of us really.

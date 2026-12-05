@@ -6,6 +6,8 @@ commentfile: 2006-01-27-puppet_show_sea
 image: "/assets/images/Mottram-organillo1-300.jpg"
 category: culture
 date: 2006-01-27 15:01:40
+excerpt: |
+  Seas of Organillo by Stephen Mottram, a puppet show at the London International Mime Festival.
 ---
 
 Last night we went with our friends Allen and Nilgun to the _London International Mime Festival's_ showing of **Seas of Organillo** by Stephen Mottram. The website descibed the play as this;

@@ -6,6 +6,8 @@ commentfile: 2006-05-14-books_dublin
 image: "/assets/images/dublin_rutherfurd-thumb.jpg"
 category: culture
 date: 2006-05-14 12:52:33
+excerpt: |
+  A short reading note on Dublin, rated 4 out of 5 stars.
 ---
 
 

@@ -6,6 +6,8 @@ commentfile: 2004-11-20-book_mother_ton
 image: "/assets/images/014014305X.02._SCMZZZZZZZ_.jpg"
 category: culture
 date: 2004-11-20 12:24:36
+excerpt: |
+  Bill Bryson's Mother Tongue, on how modern English evolved from its roots and influences.
 ---
 
 **Mother Tongue: The English Language**

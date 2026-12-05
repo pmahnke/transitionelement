@@ -6,6 +6,8 @@ commentfile: 2007-01-05-book_northern_l
 image: "/assets/images/1407102540.jpg"
 category: culture
 date: 2007-01-05 12:15:16
+excerpt: |
+  A short reading note on Northern Lights, rated 5 out of 5 stars.
 ---
 
 

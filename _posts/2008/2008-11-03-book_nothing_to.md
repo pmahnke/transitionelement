@@ -6,6 +6,8 @@ commentfile: 2008-11-03-book_nothing_to
 image: "/assets/images/0593057031.jpg"
 category: culture
 date: 2008-11-03 13:15:20
+excerpt: |
+  A short reading note on Nothing to Lose, rated 3½ out of 5 stars.
 ---
 
 

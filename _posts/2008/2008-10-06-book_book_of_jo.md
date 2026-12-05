@@ -6,6 +6,8 @@ commentfile: 2008-10-06-book_book_of_jo
 image: "/assets/images/0385338104.jpg"
 category: culture
 date: 2008-10-06 13:21:02
+excerpt: |
+  A short reading note on Book of Joe, rated 3½ out of 5 stars.
 ---
 
 

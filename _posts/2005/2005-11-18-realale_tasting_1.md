@@ -6,6 +6,8 @@ commentfile: 2005-11-18-realale_tasting_1
 image: "/assets/images/newforestcider-thumb.jpg"
 category: on food & drink
 date: 2005-11-18 21:38:44
+excerpt: |
+  Tasting notes on New Forest Cider (6%) from South England, rated 2 out of 5.
 ---
 
 ### New Forrest Cider

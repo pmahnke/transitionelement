@@ -6,6 +6,8 @@ commentfile: 2004-09-15-books_made_in_a
 image: "/assets/images/0380713810.01.MZZZZZZZ.jpg"
 category: culture
 date: 2004-09-20 17:17:42
+excerpt: |
+  A short reading note on Made in America.
 ---
 
 \[<a href="https://www.amazon.com/Made-America-Informal-History-American-ebook/dp/B0035OC7JU" target="_blank">US</a> | <a href="https://www.amazon.co.uk/Made-America-Informal-History-American-ebook/dp/B0035OC7JU" target="_blank">UK</a>\]

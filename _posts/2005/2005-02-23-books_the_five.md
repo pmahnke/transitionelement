@@ -6,6 +6,8 @@ commentfile: 2005-02-23-books_the_five
 image: "/assets/images/0786868716.01._SCMZZZZZZZ_.jpg"
 category: culture
 date: 2005-02-23 23:10:17
+excerpt: |
+  Mitch Albom's The Five People You Meet in Heaven: a quick, joyful read started on holiday in Paris.
 ---
 
 **The Five People You Meet in Heaven**

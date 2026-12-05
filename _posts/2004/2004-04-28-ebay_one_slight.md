@@ -6,6 +6,8 @@ commentfile: 2004-04-28-ebay_one_slight
 image: "/assets/images/ebay_wedding_dress.JPG"
 category: of interest
 date: 2004-04-28 15:12:26
+excerpt: |
+  An eBay listing for a slightly used size 12 wedding gown, worn only twice, and my favourite quote from it.
 ---
 
 #### One Slightly Used Size 12 Wedding Gown. Only worn twice...

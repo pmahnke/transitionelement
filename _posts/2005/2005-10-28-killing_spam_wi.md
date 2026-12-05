@@ -6,6 +6,8 @@ commentfile: 2005-10-28-killing_spam_wi
 image: "/assets/images/mailfront05-thumb.gif"
 category: on technology
 date: 2005-10-28 21:28:23
+excerpt: |
+  How Mailfront and CVM help me keep spam off the email for about twenty domains on qmail and vmailmgr.
 ---
 
 I manage the email for a 20 or so domains. A long time ago I moved everything to [qmail](http://www.qmail.org/l) with [vmailmgr](http://www.vmailmgr.org/) which I love, despite how hard it has been to get up and running as a non-programmer. The combination of safely and flexibility of the combination have been great. The problems have really been around all the other 'stuff' that you really need; IMAP (Courier), Span filters (SPAM ASSASSIN), etc... all of which have their own complexities and the start-up scripts start getting insane -- for me anyway.

@@ -6,6 +6,8 @@ commentfile: 2008-08-14-book_the_narrow
 image: "/assets/images/0446699543.jpg"
 category: culture
 date: 2008-08-14 13:33:00
+excerpt: |
+  A short reading note on The Narrows, rated 4 out of 5 stars.
 ---
 
 

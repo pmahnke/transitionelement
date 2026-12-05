@@ -6,6 +6,8 @@ commentfile: 2010-07-30-book_sovereign
 image: "/assets/images/0330436082.jpg"
 category: culture
 date: 2010-07-30 15:43:14
+excerpt: |
+  A short reading note on Sovereign, rated 5 out of 5 stars.
 ---
 
 

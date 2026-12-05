@@ -6,6 +6,8 @@ commentfile: 2008-10-16-politics_of_hat
 image: "/assets/images/mccain_asshole.jpg"
 category: of interest
 date: 2008-10-16 18:12:40
+excerpt: |
+  On voting conservatively nationally and liberally locally, and what made me give money to a party for the first time in 2008.
 ---
 
 I have always voted conservatively on the national level and liberally on the local level. It is because I feel that money spent locally is more targeted and better managed with less bureaucracy that if you try to solve the same problem at a national level.

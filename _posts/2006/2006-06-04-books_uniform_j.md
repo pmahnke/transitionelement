@@ -6,6 +6,8 @@ commentfile: 2006-06-04-books_uniform_j
 image: "/assets/images/leon_uniformjustice.jpg"
 category: culture
 date: 2006-06-04 18:37:28
+excerpt: |
+  A short reading note on Uniform Justice, rated 4 out of 5 stars.
 ---
 
 

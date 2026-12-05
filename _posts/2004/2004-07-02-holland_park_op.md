@@ -5,6 +5,8 @@ permalink: /archives/2004/07/holland_park_op.html
 commentfile: 2004-07-02-holland_park_op
 category: culture
 date: 2004-07-02 11:18:37
+excerpt: |
+  Our first Holland Park Opera of the year: Strauss's Die Fledermaus, sung in English under a tent roof.
 ---
 
 <img alt="holland_park_logo.gif" src="https://media.transitionelement.com/assets/images/holland_park_logo-thumb.gif"     />

@@ -6,6 +6,8 @@ commentfile: 2011-01-04-book_the_passag
 image: "/assets/images/0752883305.jpg"
 category: culture
 date: 2011-01-04 11:30:07
+excerpt: |
+  A short reading note on The Passage, rated 5 out of 5 stars.
 ---
 
 

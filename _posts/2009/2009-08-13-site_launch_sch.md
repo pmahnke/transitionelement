@@ -6,6 +6,8 @@ commentfile: 2009-08-13-site_launch_sch
 image: "/assets/images/SCB_parentHome_200909_cropped-thumb.png"
 category: on technology
 date: 2009-08-13 14:31:36
+excerpt: |
+  A busy summer for the web team, including a new online shop for parents to order from Scholastic Book Clubs in 11 weeks.
 ---
 
 This summer the web team has been very busy. We have had to work on three web sites simultaneously while doing more minor updates on a host of others. The biggest project has been creating a [site for parents to order online for our Book Clubs division](https://clubs-shop.scholastic.co.uk/).

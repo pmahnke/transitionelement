@@ -5,6 +5,8 @@ permalink: /archives/2006/02/looking_for_wor.html
 commentfile: 2006-02-27-looking_for_wor
 category: life in the UK
 date: 2006-02-27 09:16:40
+excerpt: |
+  Posting my CV because I was made redundant: I am looking for web, product or programme management work near Twickenham or Richmond, or on the US West Coast.
 ---
 
 Well, I seriously doubt if it will help, but I thought I should cover all bases and post my CV/Resume here.

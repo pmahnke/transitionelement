@@ -6,6 +6,8 @@ commentfile: 2007-07-17-book_salmon_fis
 image: /assets/images/book_salmonfishing.jpg
 category: culture
 date: 2007-07-17 21:57:38
+excerpt: |
+  A short reading note on Salmon Fishing in the Yemen, rated 4½ out of 5 stars.
 ---
 
 

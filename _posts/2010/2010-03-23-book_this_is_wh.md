@@ -6,6 +6,8 @@ commentfile: 2010-03-23-book_this_is_wh
 image: "/assets/images/0752885847.jpg"
 category: culture
 date: 2010-03-23 12:34:01
+excerpt: |
+  A short reading note on This Is Where I Leave You, rated 3 out of 5 stars.
 ---
 
 

@@ -6,6 +6,8 @@ commentfile: 2007-02-06-book_harry_pott
 image: "/assets/images/0439139600.jpg"
 category: culture
 date: 2007-02-06 12:10:00
+excerpt: |
+  A short reading note on Harry Potter and the Goblet of Fire, rated 4 out of 5 stars.
 ---
 
 

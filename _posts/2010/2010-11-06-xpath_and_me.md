@@ -5,6 +5,8 @@ permalink: /archives/2010/11/xpath_and_me.html
 commentfile: 2010-11-06-xpath_and_me
 category: on technology
 date: 2010-11-06 13:07:37
+excerpt: |
+  How I use XPath to cut corners on posting events to the St Margarets Community Website.
 ---
 
 I run a small, hyperlocal website, [St Margarets Community Website](httpa://stmgrts.org.uk). I do this completely in my _spare_ time and am always looking for ways to cut corners. One bit time suck is posting events where you have to:

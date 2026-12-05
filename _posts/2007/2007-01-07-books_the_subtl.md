@@ -6,6 +6,8 @@ commentfile: 2007-01-07-books_the_subtl
 image: "/assets/images/1407102559.jpg"
 category: culture
 date: 2007-01-07 12:19:19
+excerpt: |
+  A short reading note on The Subtle Knife, rated 4 out of 5 stars.
 ---
 
 

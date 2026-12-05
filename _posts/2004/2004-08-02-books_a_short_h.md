@@ -6,6 +6,8 @@ commentfile: 2004-08-02-books_a_short_h
 image: "/assets/images/0767908171.01.MZZZZZZZ.jpg"
 category: culture
 date: 2004-08-02 20:30:54
+excerpt: |
+  Bill Bryson's A Short History of Nearly Everything: funny, interesting and well written, a Christmas present from Angela.
 ---
 
 **A Short History of Nearly Everything**

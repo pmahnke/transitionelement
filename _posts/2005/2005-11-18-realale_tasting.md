@@ -6,6 +6,8 @@ commentfile: 2005-11-18-realale_tasting
 image: "/assets/images/newforestperry.jpg"
 category: on food & drink
 date: 2005-11-18 20:43:16
+excerpt: |
+  Tasting notes on New Forest Perry (7%), rated 1½ out of 5: light straw in colour with a lovely pear aroma.
 ---
 
 ### New Forrest Perry

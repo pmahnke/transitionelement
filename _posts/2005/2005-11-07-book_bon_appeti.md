@@ -6,6 +6,8 @@ commentfile: 2005-11-07-book_bon_appeti
 image: "/assets/images/075153269X-thumb.jpg"
 category: culture
 date: 2005-11-07 09:07:57
+excerpt: |
+  Bon Appetit! by Peter Mayle, a light read in the same memoir style, visiting French country fairs and food festivals.
 ---
 
 

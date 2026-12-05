@@ -6,6 +6,8 @@ commentfile: 2011-07-26-book_chronicle
 image: "/assets/images/1400031850.jpg"
 category: culture
 date: 2011-07-26 16:43:25
+excerpt: |
+  A short reading note on Chronicle of a Blood Merchant, rated 5 out of 5 stars.
 ---
 
 

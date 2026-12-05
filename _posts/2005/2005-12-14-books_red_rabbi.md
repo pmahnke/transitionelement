@@ -6,6 +6,8 @@ commentfile: 2005-12-14-books_red_rabbi
 image: "/assets/images/clancy-redrabbit.jpg"
 category: culture
 date: 2005-12-14 13:12:03
+excerpt: |
+  A short reading note on Red Rabbit, rated 3 out of 5 stars.
 ---
 
 

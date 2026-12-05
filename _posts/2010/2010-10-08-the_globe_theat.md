@@ -6,6 +6,8 @@ commentfile: 2010-10-08-the_globe_theat
 image: "/assets/images/5065208597_2d01056f2e.jpg"
 category: culture
 date: 2010-10-08 21:07:56
+excerpt: |
+  Henry IV Part I at The Globe Theatre, our first visit there in ten years, with friends.
 ---
 
 Tonight we went to _The Globe Theatre_ to see Shakespeare's Henry IV, Part I with the Pacey's. After 10 years, we had never been to The Globe, so it was great just to see the place. It is an amazing place, part open air, part sheltered. We were on the first floor, under a roof and mostly out of the wind. The only problem is the seats are mighty uncomfortable, not helped by the people to the side of us squishing us in.

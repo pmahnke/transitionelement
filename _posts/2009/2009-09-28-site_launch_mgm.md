@@ -6,6 +6,8 @@ commentfile: 2009-09-28-site_launch_mgm
 image: "/assets/images/mgm_student_home.jpg"
 category: on technology
 date: 2009-09-28 21:33:39
+excerpt: |
+  The Phase 2 relaunch of MGM Plus, a site for teenagers learning English, with a pen-pal-style application, activities, and a points system.
 ---
 
 So it was really was a big Phase 2 're-launch' I guess. But it was a lot of work and a great project. We love all the MGM people. They are really lovely to work with and great things come out of that collaboration.

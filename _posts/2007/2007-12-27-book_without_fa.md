@@ -6,6 +6,8 @@ commentfile: 2007-12-27-book_without_fa
 image: "/assets/images/0515144312.jpg"
 category: culture
 date: 2007-12-27 22:23:27
+excerpt: |
+  A short reading note on Without Fail, rated 4 out of 5 stars.
 ---
 
 

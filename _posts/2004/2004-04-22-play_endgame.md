@@ -6,6 +6,8 @@ commentfile: 2004-04-22-play_endgame
 image: "/assets/images/endgame.jpg"
 category: culture
 date: 2004-04-22 10:56:25
+excerpt: |
+  Samuel Beckett's Endgame at the Albery with Michael Gambon and Lee Evans: funny, hard to follow, and very well acted.
 ---
 
 Tonight we went to dinner and the Samuel Beckett play, Endgame at the Albery with Anne and Paul.

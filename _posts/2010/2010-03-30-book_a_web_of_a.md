@@ -6,6 +6,8 @@ commentfile: 2010-03-30-book_a_web_of_a
 image: "/assets/images/1407115170.jpg"
 category: culture
 date: 2010-03-30 13:03:54
+excerpt: |
+  A short reading note on A Web of Air, rated 3 out of 5 stars.
 ---
 
 

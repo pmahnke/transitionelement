@@ -6,6 +6,8 @@ commentfile: 2005-11-07-work_for_beer
 image: "/assets/images/realalelogo-thumb.gif"
 category: life in the UK
 date: 2005-11-07 20:53:27
+excerpt: |
+  I have an informal deal to format and send out the monthly Real Ale newsletter, so officially I work for beer.
 ---
 
 _Would you work for beer?_

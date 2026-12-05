@@ -6,6 +6,8 @@ commentfile: 2005-08-16-book_collapse_h
 image: "/assets/images/collapse.jpg"
 category: culture
 date: 2005-08-16 17:16:40
+excerpt: |
+  Collapse by Jared Diamond, the follow-up to Guns, Germs & Steel, on why societies choose to fail or survive.
 ---
 
 

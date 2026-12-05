@@ -6,6 +6,8 @@ commentfile: 2005-12-23-play_the_nutcra
 image: "/assets/images/nutcrakerticket05-thumb.gif"
 category: culture
 date: 2005-12-23 15:06:15
+excerpt: |
+  Taking the boys, then four and six, to the English National Ballet's Nutcracker at the Coliseum.
 ---
 
 We figured that this might be the year to take the boys (aged 4 and 6) to see _The Nutcracker_. We have fond memories of seeing it as children and as adults. The production we picked was the _English National Ballet's_ version at the Coliseum.

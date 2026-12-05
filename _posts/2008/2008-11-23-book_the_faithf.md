@@ -6,6 +6,8 @@ commentfile: 2008-11-23-book_the_faithf
 image: "/assets/images/0515144347.jpg"
 category: culture
 date: 2008-11-23 21:52:38
+excerpt: |
+  A short reading note on The Faithful Spy, rated 3½ out of 5 stars.
 ---
 
 

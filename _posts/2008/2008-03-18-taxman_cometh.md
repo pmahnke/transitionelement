@@ -6,6 +6,8 @@ commentfile: 2008-03-18-taxman_cometh
 image: "/assets/images/adarling.jpg"
 category: life in the UK
 date: 2008-03-18 10:49:58
+excerpt: |
+  Why we may leave the UK over the 2008 non-dom tax changes, including the £30,000 a year levy for each non-dom adult.
 ---
 
 So sad, but I think we will be leaving the UK in the next year or so, all because of Alistair Darling's new "non-dom" tax changes. Even though the details have not been published and the IRS in the US hasn't commented, it clearly is going to cost me and my family more money to be in the UK -- and we believe unfairly.

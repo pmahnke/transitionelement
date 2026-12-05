@@ -5,6 +5,8 @@ permalink: /archives/2005/02/travel_journals.html
 commentfile: 2005-02-05-travel_journals
 category: travel
 date: 2005-02-05 13:24:14
+excerpt: |
+  An introduction to my travel journals: the trips and pictures I share to give back to the sites that helped us plan, with more to come from the old site.
 ---
 
 We have been luck enough to travel around a fair amount. I have been very slow to add these trips to the weblog; however, its a fair amount of work.

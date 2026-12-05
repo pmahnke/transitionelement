@@ -6,6 +6,8 @@ commentfile: 2010-08-30-book_mockingjay
 image: "/assets/images/1407109375.jpg"
 category: culture
 date: 2010-08-30 14:29:28
+excerpt: |
+  A short reading note on Mockingjay, rated 4 out of 5 stars.
 ---
 
 

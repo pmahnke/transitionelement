@@ -6,6 +6,8 @@ commentfile: 2006-08-28-slight_bounty
 image: "/assets/images/crop_after_rain.jpg"
 category: on food & drink
 date: 2006-08-28 14:35:54
+excerpt: |
+  A slight bounty at the allotment after a hosepipe ban and drought: plum tomatoes, courgettes, beans and berries came back with the rain.
 ---
 
 Last year we barely got the allotment going since we received it so late in the season. So this year, we really had our hope up, specially with the early success or lettuces; however, this entire season London has been under a hosepipe ban and drought have nearly ruined us.

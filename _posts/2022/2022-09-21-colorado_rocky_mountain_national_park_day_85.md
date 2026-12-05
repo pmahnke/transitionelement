@@ -7,6 +7,7 @@ category: travel
 date: 2022-09-21 12:40:00
 image: "/assets/images/insta/IMG_4500.jpg"
 excerpt: |
+  Day 85 of our 2022 trip, in Rocky Mountain National Park, Colorado.
 ---
 
 Day 85

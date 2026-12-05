@@ -6,6 +6,8 @@ commentfile: 2004-07-12-books_star_of_t
 image: "/assets/images/0099469626.02.MZZZZZZZ.jpg"
 category: culture
 date: 2004-07-12 20:16:20
+excerpt: |
+  Star of the Sea by Joseph O'Connor, a murder aboard a ship carrying Irish emigrants to America during the potato famine.
 ---
 
 

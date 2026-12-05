@@ -6,6 +6,8 @@ commentfile: 2005-06-20-apple_with_inte_1
 image: "/assets/images/beautyshot_power_mac_g5-thu.gif"
 category: on technology
 date: 2005-06-20 20:01:02
+excerpt: |
+  Part 2: my Apple G4 died, and with repairs costing more than a new machine and my job in doubt, I had a decision to make.
 ---
 
 Well, as I shared [here](/archives/2005/06/apple_with_inte.html) my wonderful Apple G4 died recently a horrible death... a memory chip and one of the two CPUs kicked the bucket... and the cost of repair was greater than the value of a new machine -- naturally.

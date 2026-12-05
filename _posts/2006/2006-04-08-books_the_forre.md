@@ -6,6 +6,8 @@ commentfile: 2006-04-08-books_the_forre
 image: "/assets/images/theforrestcover-thumb.jpg"
 category: culture
 date: 2006-04-08 16:51:29
+excerpt: |
+  A short reading note on The Forrest, rated 3½ out of 5 stars.
 ---
 
 

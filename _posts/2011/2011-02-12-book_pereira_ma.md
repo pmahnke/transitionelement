@@ -6,6 +6,8 @@ commentfile: 2011-02-12-book_pereira_ma
 image: "/assets/images/1847679366.jpg"
 category: culture
 date: 2011-02-12 09:16:44
+excerpt: |
+  A short reading note on Pereira Maintains, rated 5 out of 5 stars.
 ---
 
 

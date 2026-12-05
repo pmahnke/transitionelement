@@ -6,6 +6,8 @@ commentfile: 2008-03-02-book_a_darkness
 image: "/assets/images/0446667900.jpg"
 category: culture
 date: 2008-03-02 21:26:29
+excerpt: |
+  A short reading note on A Darkness More Than Night, rated 4½ out of 5 stars.
 ---
 
 

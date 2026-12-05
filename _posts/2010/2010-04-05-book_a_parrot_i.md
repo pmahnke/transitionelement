@@ -6,6 +6,8 @@ commentfile: 2010-04-05-book_a_parrot_i
 image: "/assets/images/0956003818.jpg"
 category: culture
 date: 2010-04-05 12:40:32
+excerpt: |
+  A short reading note on A Parrot in the Pepper Tree, rated 4 out of 5 stars.
 ---
 
 

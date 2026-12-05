@@ -6,6 +6,8 @@ commentfile: 2007-09-23-embarrassment_o
 image: "/assets/images/Licorice.jpg"
 category: on food & drink
 date: 2007-09-23 21:19:47
+excerpt: |
+  How a lifelong love of liquorice led to Dutch drop, and the price of a bar of Panda in London.
 ---
 
 How does a thing start?

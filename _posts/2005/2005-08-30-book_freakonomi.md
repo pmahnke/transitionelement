@@ -6,6 +6,8 @@ commentfile: 2005-08-30-book_freakonomi
 image: "/assets/images/freakanomics-thumb.jpg"
 category: culture
 date: 2005-08-30 17:51:45
+excerpt: |
+  Freakonomics by Levitt and Dubner: a quick, interesting read, though more dumbed down and commercial than I would have liked.
 ---
 
 

@@ -6,6 +6,8 @@ commentfile: 2010-12-20-book_leviathan
 image: "/assets/images/0007230141.jpg"
 category: culture
 date: 2010-12-20 11:42:49
+excerpt: |
+  A short reading note on Leviathan, rated 4 out of 5 stars.
 ---
 
 

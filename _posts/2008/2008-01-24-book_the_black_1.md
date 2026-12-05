@@ -6,6 +6,8 @@ commentfile: 2008-01-24-book_the_black_1
 image: "/assets/images/0446612731.jpg"
 category: culture
 date: 2008-01-24 21:52:16
+excerpt: |
+  A short reading note on The Black Echo, rated 4 out of 5 stars.
 ---
 
 

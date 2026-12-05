@@ -6,6 +6,8 @@ image: "/assets/images/play_pugalist_specialist.jpg"
 commentfile: 2004-01-26-play_the_pugali
 category: culture
 date: 2004-01-26 22:51:28
+excerpt: |
+  Seeing The Pugilist Specialist at the Soho on a £5 ticket deal, and why a night out in London is never really free; a modern morality play about history, heroes and villains.
 ---
 
 We saw this at the Soho with their £5 ticket deal.

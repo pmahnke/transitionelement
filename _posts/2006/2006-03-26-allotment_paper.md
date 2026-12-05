@@ -6,6 +6,8 @@ commentfile: 2006-03-26-allotment_paper
 image: "/assets/images/paperpot.jpg"
 category: life in the UK
 date: 2006-03-26 20:29:46
+excerpt: |
+  Our first full season with an allotment, and how we started early with paper pots.
 ---
 
 This is our first full season with an Allotment. Last year we got a _very_ overgrown allotment quite late in the season and spent a good deal of time digging it out. We did get a fruit cage in and a huge amount of tomatoes -- that was largely it.

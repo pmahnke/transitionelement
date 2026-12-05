@@ -6,6 +6,8 @@ commentfile: 2005-04-16-books_flashman
 image: "/assets/images/0452261910.01.__SCMZZZZZZZ_.jpg"
 category: culture
 date: 2005-04-16 21:28:46
+excerpt: |
+  A short reading note on Flashman and the Dragon, rated 4 out of 5 stars.
 ---
 
 #### Flashman and the Dragon

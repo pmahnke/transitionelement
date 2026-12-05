@@ -6,6 +6,8 @@ commentfile: 2010-07-22-book_dark_fire
 image: "/assets/images/0330450786.jpg"
 category: culture
 date: 2010-07-22 15:37:17
+excerpt: |
+  A short reading note on Dark Fire, rated 4 out of 5 stars.
 ---
 
 

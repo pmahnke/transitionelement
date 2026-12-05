@@ -6,6 +6,8 @@ commentfile: 2006-02-28-food_pfannkuche
 image: "/assets/images/Pfannkuchen.jpg"
 category: on food & drink
 date: 2006-02-28 09:37:58
+excerpt: |
+  Pancake Day in England, also known as Shrove Tuesday, and how we made pfannkuchen.
 ---
 
 Well today was 'Pancake Day' here in England, better known as [Shrove Tuesday](http://en.wikipedia.org/wiki/Shrove_Tuesday) or 'Mardi Gras'. In fact, it seems that most people don't even know of its religious meaning at all. This is from the Wikipedia:

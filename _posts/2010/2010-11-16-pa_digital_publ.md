@@ -5,6 +5,8 @@ permalink: /archives/2010/11/pa_digital_publ.html
 commentfile: 2010-11-16-pa_digital_publ
 category: on technology
 date: 2010-11-16 15:12:15
+excerpt: |
+  Notes from the PA Digital Publishing Forum on e-book lending models, held on 10th November 2010.
 ---
 
 _Notes from the PA Digital Publishing Forum_

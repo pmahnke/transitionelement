@@ -6,6 +6,8 @@ commentfile: 2006-01-12-tasting_notes_r_2
 image: "/assets/images/beer_nelsonrevenge.gif"
 category: on food & drink
 date: 2006-01-12 15:30:10
+excerpt: |
+  Tasting notes on Nelson's Revenge (4.5%) from Woodforde's, rated 4 out of 5: a nearly perfect bitter.
 ---
 
 **Nelson's Revenge**

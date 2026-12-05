@@ -6,6 +6,8 @@ commentfile: 2008-10-28-books_the_irres
 image: "/assets/images/book_wilberforce.jpg"
 category: culture
 date: 2008-10-28 22:24:50
+excerpt: |
+  A short reading note on The Irresistible Inheritance of Wilberforce, rated 3 out of 5 stars.
 ---
 
 #### The Irresistible Inheritance of Wilberforce: A Novel in Four Vintages

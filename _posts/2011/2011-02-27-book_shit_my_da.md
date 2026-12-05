@@ -6,6 +6,8 @@ commentfile: 2011-02-27-book_shit_my_da
 image: "/assets/images/0752227408.jpg"
 category: culture
 date: 2011-02-27 11:23:37
+excerpt: |
+  A short reading note on Shit My Dad Says, rated 3 out of 5 stars.
 ---
 
 

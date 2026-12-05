@@ -6,6 +6,8 @@ commentfile: 2010-04-14-book_the_girl_w_2
 image: "/assets/images/1849162743.jpg"
 category: culture
 date: 2010-04-14 12:47:11
+excerpt: |
+  A short reading note on The Girl Who Kicked the Hornets' Nest, rated 4 out of 5 stars.
 ---
 
 

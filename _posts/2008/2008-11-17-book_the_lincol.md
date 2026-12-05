@@ -6,6 +6,8 @@ commentfile: 2008-11-17-book_the_lincol
 image: "/assets/images/0446616451.jpg"
 category: culture
 date: 2008-11-17 10:03:04
+excerpt: |
+  A short reading note on The Lincoln Lawyer, rated 4 out of 5 stars.
 ---
 
 

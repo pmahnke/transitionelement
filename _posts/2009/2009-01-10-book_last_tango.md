@@ -6,6 +6,8 @@ commentfile: 2009-01-10-book_last_tango
 image: "/assets/images/0747566763.jpg"
 category: culture
 date: 2009-01-10 22:06:55
+excerpt: |
+  A short reading note on Last Tango in Aberystwyth, rated 4 out of 5 stars.
 ---
 
 

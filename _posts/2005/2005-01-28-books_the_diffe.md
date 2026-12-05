@@ -6,6 +6,8 @@ commentfile: 2005-01-28-books_the_diffe
 image: "/assets/images/055329461X.01._SCMZZZZZZZ_.jpg"
 category: culture
 date: 2005-01-28 07:18:51
+excerpt: |
+  The Difference Engine by William Gibson and Bruce Sterling, an alternate Victorian history in which Babbage builds his thinking machine.
 ---
 
 **The Difference Engine**

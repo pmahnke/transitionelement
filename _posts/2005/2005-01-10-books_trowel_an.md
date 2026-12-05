@@ -6,6 +6,8 @@ commentfile: 2005-01-10-books_trowel_an
 image: "/assets/images/0340765437.02._SCMZZZZZZZ_.jpg"
 category: culture
 date: 2005-01-10 10:51:55
+excerpt: |
+  Trowel and Error, Alan Titchmarsh's gentle, well-spoken memoirs, a Christmas present from Angela.
 ---
 
 **Trowel and Error**

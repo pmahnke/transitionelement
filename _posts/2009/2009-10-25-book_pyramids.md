@@ -6,6 +6,8 @@ commentfile: 2009-10-25-book_pyramids
 image: "/assets/images/0061020656.jpg"
 category: culture
 date: 2009-10-25 21:35:30
+excerpt: |
+  A short reading note on Pyramids, rated 4 out of 5 stars.
 ---
 
 

@@ -6,6 +6,8 @@ commentfile: 2010-02-06-book_three_men
 image: "/assets/images/0140621334.jpg"
 category: culture
 date: 2010-02-06 21:56:30
+excerpt: |
+  A short reading note on Three Men in a Boat, rated 5 out of 5 stars.
 ---
 
 

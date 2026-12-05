@@ -6,6 +6,8 @@ commentfile: 2005-11-16-concert_ezio
 category: culture
 date: 2005-11-16 23:35:24
 
+excerpt: |
+  Seeing Ezio at the Bar Academy in Islington, a band Angela found online and ordered two albums from; they were amazing.
 ---
 
 I don't know where she found this band, but Angela out of the blue ordered two albums from their website. Then has been watching them to play a show in London that we can go to. It ended up being tonight. They were amazing.

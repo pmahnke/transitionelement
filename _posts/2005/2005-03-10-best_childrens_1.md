@@ -5,6 +5,8 @@ permalink: /archives/2005/03/best_childrens_1.html
 commentfile: 2005-03-10-best_childrens_1
 category: of interest
 date: 2005-03-10 16:06:54
+excerpt: |
+  A running list of the best children's books, from my boys (then three and five) and me.
 ---
 
 My good friends John & Kim Cook asked me which kid's books I liked the best. I thought that I would start to capture a list of the ones that I like _and_ the kids like.

@@ -6,6 +6,8 @@ commentfile: 2006-01-03-books_the_divin
 image: "/assets/images/divingbell.jpg"
 category: culture
 date: 2006-01-03 18:33:17
+excerpt: |
+  A short reading note on The Diving-bell and the Butterfly, rated 4 out of 5 stars.
 ---
 
 

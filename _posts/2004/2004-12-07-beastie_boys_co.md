@@ -6,6 +6,8 @@ commentfile: 2004-12-07-beastie_boys_co
 image: "/assets/images/bboys_ticket_wembley.jpg"
 category: culture
 date: 2004-12-07 21:25:15
+excerpt: |
+  Beastie Boys at Wembley: a great concert, spoiled a little by Wembley's poor acoustics and the volume.
 ---
 
 What a surprise! I hemmed and hawed... I didn't think that Angela would want to go again... I didn't think we should spend the money... Well Angela saw the tickets and went for it without thinking!

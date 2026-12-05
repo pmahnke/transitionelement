@@ -6,6 +6,8 @@ commentfile: 2006-03-26-food_profiterol
 image: "/assets/images/profiterole.jpg"
 category: on food & drink
 date: 2006-03-26 20:17:03
+excerpt: |
+  Making profiteroles with chocolate pudding and whipped cream for Mother's Day, Angela's choice of dessert.
 ---
 
 Today is Mother's Day in the UK.

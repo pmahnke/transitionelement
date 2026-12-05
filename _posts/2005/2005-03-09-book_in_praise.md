@@ -6,6 +6,8 @@ commentfile: 2005-03-09-book_in_praise
 image: "/assets/images/0752864416.02._SCMZZZZZZZ_.jpg"
 category: culture
 date: 2005-03-09 16:50:33
+excerpt: |
+  In Praise of Slow by Carl Honoré, on people around the world choosing to slow down, like the slow food movement.
 ---
 
 

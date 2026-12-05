@@ -6,6 +6,8 @@ commentfile: 2007-02-01-book_the_life_a
 image: "/assets/images/book_thunderboltkid.jpg"
 category: culture
 date: 2007-02-01 21:48:25
+excerpt: |
+  A short reading note on The Life and Times of the Thunderbolt Kid: A Memoir, rated 4 out of 5 stars.
 ---
 
 

@@ -6,6 +6,8 @@ commentfile: 2009-04-08-book_mortal_eng
 image: "/assets/images/0439979439.jpg"
 category: culture
 date: 2009-04-08 21:49:09
+excerpt: |
+  A short reading note on Mortal Engines, rated 5 out of 5 stars.
 ---
 
 

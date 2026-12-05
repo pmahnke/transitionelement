@@ -6,6 +6,8 @@ commentfile: 2004-11-19-book_kitchen_co
 image: "/assets/images/book_kitchenconfidential.jpg"
 category: culture
 date: 2004-11-19 12:26:14
+excerpt: |
+  A short reading note on Kitchen Confidential.
 ---
 
 \[<a href="https://www.amazon.com/Kitchen-Confidential-Anthony-Bourdain-ebook/dp/B004U9J9GS?_encoding=UTF8&qid=&sr=" target="_blank">US</a> | <a href="https://www.amazon.co.uk/Kitchen-Confidential-Anthony-Bourdain-ebook/dp/B004U9J9GS?_encoding=UTF8&qid=&sr=" target="_blank">UK</a>\]

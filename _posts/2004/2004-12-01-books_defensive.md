@@ -6,6 +6,8 @@ commentfile: 2004-12-01-books_defensive
 image: "/assets/images/073571410X.02._SCMZZZZZZZ_.jpg"
 category: culture
 date: 2004-12-01 11:48:49
+excerpt: |
+  Defensive Design for the Web by 37signals: good reminders on error messages, help and forms, though I can't change much on my own company's site.
 ---
 
 

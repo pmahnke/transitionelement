@@ -6,6 +6,8 @@ commentfile: 2005-11-22-tasting_notes_r
 image: "/assets/images/red_admiral.jpg"
 category: on food & drink
 date: 2005-11-22 21:38:30
+excerpt: |
+  Tasting notes on Red Admiral Ale (4.2%) from Fox Brewery, rated 4½ out of 5: red and smooth with a lovely hoppy finish.
 ---
 
 ### Red Admiral Ale

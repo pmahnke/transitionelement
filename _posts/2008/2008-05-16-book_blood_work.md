@@ -6,6 +6,8 @@ commentfile: 2008-05-16-book_blood_work
 image: "/assets/images/0446690449.jpg"
 category: culture
 date: 2008-05-16 15:03:35
+excerpt: |
+  A short reading note on Blood Work, rated 4 out of 5 stars.
 ---
 
 

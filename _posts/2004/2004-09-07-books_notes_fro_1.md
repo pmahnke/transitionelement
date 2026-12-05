@@ -6,6 +6,8 @@ commentfile: 2004-09-07-books_notes_fro_1
 image: "/assets/images/0552996009.02.THUMBZZZ.jpg"
 category: culture
 date: 2004-09-07 10:14:14
+excerpt: |
+  Bill Bryson's Notes from a Small Island, a funny trip through Britain as he prepares to move to the US after twenty years.
 ---
 
 

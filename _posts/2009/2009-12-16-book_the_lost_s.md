@@ -6,6 +6,8 @@ commentfile: 2009-12-16-book_the_lost_s
 image: "/assets/images/059305427X.jpg"
 category: culture
 date: 2009-12-16 21:48:38
+excerpt: |
+  A short reading note on The Lost Symbol, rated 3½ out of 5 stars.
 ---
 
 

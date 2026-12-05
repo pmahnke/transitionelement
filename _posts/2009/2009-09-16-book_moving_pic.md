@@ -6,6 +6,8 @@ commentfile: 2009-09-16-book_moving_pic
 image: "/assets/images/0552134635.jpg"
 category: culture
 date: 2009-09-16 16:34:49
+excerpt: |
+  A short reading note on Moving Pictures, rated 3 out of 5 stars.
 ---
 
 

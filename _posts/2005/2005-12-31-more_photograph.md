@@ -5,6 +5,8 @@ permalink: /archives/2005/12/more_photograph.html
 commentfile: 2005-12-31-more_photograph
 category: on technology
 date: 2005-12-31 15:20:52
+excerpt: |
+  A rainy half-day at Kew's Palm House and Temperate House testing depth of field with Dirk's new camera.
 ---
 
 My [last post](/archives/2005/12/8_megapixels_of.html) was about Dirk's new camera. Well today we took a half day to test it out. We had planned the date two days ago, when we woke up this morning, it was pouring rain. Since we are members of Kew, and it five minutes away, I grabbed a visitor pass and we headed over to take some pictures in the _Palm House_ and _Temperate House_.

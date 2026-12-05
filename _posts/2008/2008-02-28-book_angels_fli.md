@@ -6,6 +6,8 @@ commentfile: 2008-02-28-book_angels_fli
 image: "/assets/images/0446607274.jpg"
 category: culture
 date: 2008-02-28 21:31:24
+excerpt: |
+  A short reading note on Angels Flight, rated 4 out of 5 stars.
 ---
 
 

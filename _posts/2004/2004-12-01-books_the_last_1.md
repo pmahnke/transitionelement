@@ -6,6 +6,8 @@ commentfile: 2004-12-01-books_the_last_1
 image: "/assets/images/0670891789.01._SCMZZZZZZZ_.jpg"
 category: culture
 date: 2004-12-01 11:44:45
+excerpt: |
+  The Last Days of Haute Cuisine by Patric Kuh, on how French cooking in the US gave way to American and Californian food; interesting but awkwardly written.
 ---
 
 **The Last Days of Haute Cuisine**

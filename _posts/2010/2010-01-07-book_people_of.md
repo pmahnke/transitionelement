@@ -6,6 +6,8 @@ commentfile: 2010-01-07-book_people_of
 image: "/assets/images/0007177437.jpg"
 category: culture
 date: 2010-01-07 21:54:20
+excerpt: |
+  A short reading note on People of the Book, rated 4 out of 5 stars.
 ---
 
 

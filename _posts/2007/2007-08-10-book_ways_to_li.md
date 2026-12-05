@@ -6,6 +6,8 @@ commentfile: 2007-08-10-book_ways_to_li
 image: "/assets/images/book_waystoliveforever.jpg"
 category: culture
 date: 2007-08-10 22:06:41
+excerpt: |
+  A short reading note on Ways to Live Forever, rated 4½ out of 5 stars.
 ---
 
 

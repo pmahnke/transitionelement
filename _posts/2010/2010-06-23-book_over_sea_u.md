@@ -6,6 +6,8 @@ commentfile: 2010-06-23-book_over_sea_u
 image: "/assets/images/0140303626.jpg"
 category: culture
 date: 2010-06-23 15:25:05
+excerpt: |
+  A short reading note on Over Sea, Under Stone, rated 3 out of 5 stars.
 ---
 
 

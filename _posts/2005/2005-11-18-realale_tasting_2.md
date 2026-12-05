@@ -6,6 +6,8 @@ commentfile: 2005-11-18-realale_tasting_2
 image: "/assets/images/twopints.jpg"
 category: on food & drink
 date: 2005-11-18 21:57:23
+excerpt: |
+  Tasting notes on Two Pints Bitter (4%) from Cropton Brewery, rated 1½ out of 5: dark and very smooth.
 ---
 
 ### Two Pints Bitter

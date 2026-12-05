@@ -6,6 +6,8 @@ commentfile: 2004-05-15-the_shape_of_th
 category: culture
 date: 2004-05-15 00:57:54
 
+excerpt: |
+  The Shape of Things, a London play about an art student who remakes a man by pretending to be his girlfriend.
 ---
 
 #### or the Truth About Relationships

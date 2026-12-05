@@ -6,6 +6,8 @@ commentfile: 2009-04-14-book_infernal_d
 image: "/assets/images/0060826371.jpg"
 category: culture
 date: 2009-04-14 14:42:47
+excerpt: |
+  A short reading note on Infernal Devices, rated 4 out of 5 stars.
 ---
 
 

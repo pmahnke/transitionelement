@@ -6,6 +6,8 @@ commentfile: 2008-08-26-book_the_closer
 image: "/assets/images/0446699551.jpg"
 category: culture
 date: 2008-08-26 13:28:40
+excerpt: |
+  A short reading note on The Closers, rated 4 out of 5 stars.
 ---
 
 

@@ -6,6 +6,8 @@ commentfile: 2007-03-17-book_carry_me_d
 image: "/assets/images/book_carrymedown.jpg"
 category: culture
 date: 2007-03-17 21:52:40
+excerpt: |
+  A short reading note on Carry Me Down, rated 4 out of 5 stars.
 ---
 
 

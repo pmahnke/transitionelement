@@ -6,6 +6,8 @@ commentfile: 2011-09-01-book_black_snow
 image: "/assets/images/009947932X.jpg"
 category: culture
 date: 2011-09-01 16:44:24
+excerpt: |
+  A short reading note on Black Snow, rated 4 out of 5 stars.
 ---
 
 

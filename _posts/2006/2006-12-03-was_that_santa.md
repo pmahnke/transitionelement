@@ -6,6 +6,8 @@ commentfile: 2006-12-03-was_that_santa
 category: culture
 date: 2006-12-03 16:04:29
 
+excerpt: |
+  A small moment with Owen on Christmas: "Dad, was that really Santa?"
 ---
 
 "Dad, was that *really* Santa?"

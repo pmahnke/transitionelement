@@ -6,6 +6,8 @@ commentfile: 2005-11-07-measuremap_from_1
 image: "/assets/images/measuremap-thumb.gif"
 category: on technology
 date: 2005-11-07 12:21:25
+excerpt: |
+  My feedback to Adaptive Path after two weeks with MeasureMap, their new blog stats package.
 ---
 
 For the past two weeks I have been looking at a new blog stats package from [Adaptive Path](http://www.adaptivepath.com/) called [MeasureMap](http://eee.measuremap.com/). What follows is a feedback email that I sent them. I haven't heard anything from them, but they welcomed people posting the information.

@@ -6,6 +6,8 @@ commentfile: 2007-01-14-book_the_amber
 image: "/assets/images/1407102567.jpg"
 category: culture
 date: 2007-01-14 12:24:25
+excerpt: |
+  A short reading note on The Amber Spyglass, rated 4 out of 5 stars.
 ---
 
 

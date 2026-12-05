@@ -5,6 +5,8 @@ permalink: /archives/2011/06/w_wh_who_whoa_1.html
 commentfile: 2011-06-22-w_wh_who_whoa_1
 category: on technology
 date: 2011-06-22 18:46:02
+excerpt: |
+  Google Chrome's prerendering feature and the odd 404s it can cause in the server error log when you type slowly.
 ---
 
 <a href="https://media.transitionelement.com/assets/images/Google-Chrome-icon.png"><img alt="Google-Chrome-icon.png" src="https://media.transitionelement.com/assets/images/Google-Chrome-icon-thumb.png" class="span-4 right" /></a>

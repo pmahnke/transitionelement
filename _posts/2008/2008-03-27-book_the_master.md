@@ -6,6 +6,8 @@ commentfile: 2008-03-27-book_the_master
 image: "/assets/images/book_mastermargarita.jpg"
 category: culture
 date: 2008-03-27 22:18:47
+excerpt: |
+  A short reading note on The Master and Margarita, rated 5 out of 5 stars.
 ---
 
 #### The Master and Margarita

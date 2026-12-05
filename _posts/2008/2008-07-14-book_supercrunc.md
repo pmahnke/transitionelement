@@ -6,6 +6,8 @@ commentfile: 2008-07-14-book_supercrunc
 image: "/assets/images/0719564654.jpg"
 category: culture
 date: 2008-07-14 14:50:26
+excerpt: |
+  A short reading note on Supercrunchers, rated 3½ out of 5 stars.
 ---
 
 

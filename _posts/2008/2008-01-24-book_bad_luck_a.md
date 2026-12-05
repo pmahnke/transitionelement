@@ -6,6 +6,8 @@ commentfile: 2008-01-24-book_bad_luck_a
 image: "/assets/images/0553818104.jpg"
 category: culture
 date: 2008-01-24 21:58:48
+excerpt: |
+  A short reading note on Bad Luck and Trouble, rated 4 out of 5 stars.
 ---
 
 

@@ -6,6 +6,8 @@ commentfile: 2009-12-18-book_nine_drago
 image: "/assets/images/0752875876.jpg"
 category: culture
 date: 2009-12-18 21:51:56
+excerpt: |
+  A short reading note on Nine Dragons, rated 4 out of 5 stars.
 ---
 
 

@@ -6,6 +6,8 @@ commentfile: 2008-04-16-book_void_moon
 image: "/assets/images/0446694258.jpg"
 category: culture
 date: 2008-04-16 21:13:57
+excerpt: |
+  A short reading note on Void Moon, rated 3½ out of 5 stars.
 ---
 
 

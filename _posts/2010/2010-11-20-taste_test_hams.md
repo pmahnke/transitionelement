@@ -5,6 +5,8 @@ permalink: /archives/2010/11/taste_test_hams.html
 commentfile: 2010-11-20-taste_test_hams
 category: on food & drink
 date: 2010-11-20 18:46:51
+excerpt: |
+  A taste test of Ham's Backhaus German Bakers, our Saturday morning stop for broetchen, liverwurst and cake.
 ---
 
 For years, every month or so, we have been going over to Ham on a Saturday morning to the [Backhaus German Bakers](http://www.backhaus.co.uk/) for rolls (Broetchen) and liverwurst. We also usually get a Bretzel and Rhubarb or Poppy seed cake. Some days are better than others, but it is always a treat. The rolls and liverwurst are _far_ superiour to anything we have found in a British shop. Not to put down British bread, we love that, but rolls. Sorry, no

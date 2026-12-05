@@ -6,6 +6,8 @@ commentfile: 2005-05-25-announcing_the
 image: "/assets/images/stmgrts_invers_logo_med-thumb.gif"
 category: life in the UK
 date: 2005-05-25 09:04:27
+excerpt: |
+  Launching a community website for St Margarets, the village near London where I live, which sits between Richmond and Twickenham.
 ---
 
 For a long time I have wanted to do something like this, but have always been too busy. Finally a good friend spurred me into action (not to mention some job issues) and I have built a new community website for the village I live in, St Margarets, right outside London.

@@ -6,6 +6,8 @@ commentfile: 2005-02-24-a_raisin_in_the
 image: "/assets/images/RAISIN.jpg"
 category: culture
 date: 2005-02-24 16:58:29
+excerpt: |
+  A Raisin in the Sun at the Lyric Hammersmith: an unexpected, amazing play from 1959 that changed my understanding of the black American experience of the time.
 ---
 
 Performed at the <em>Lyric Hammersmith</em>, this play was simply amazing and totally unexpected. Unexpected because Angela told me it was a happy gospel-like musical -- and it isn't, also because it coming from 1959 completely destroyed my understanding of the black American condition at the time. It talked about things in a familiar way that I didn't think were formalized until the late 60's or 70's.

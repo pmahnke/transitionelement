@@ -6,6 +6,8 @@ commentfile: 2004-10-02-books_a_walk_in
 image: "/assets/images/0767902521.01.MZZZZZZZ.jpg"
 category: culture
 date: 2004-10-02 09:58:22
+excerpt: |
+  A Walk in the Woods, Bryson on the Appalachian Trail, read as part of my habit of reading an author's whole body of work in one stint.
 ---
 
 **A Walk in the Woods: Rediscovering America on the Appalachian Trail**

@@ -6,6 +6,8 @@ commentfile: 2010-03-07-book_the_girl_w
 image: "/assets/images/1847245455.jpg"
 category: culture
 date: 2010-03-07 12:25:30
+excerpt: |
+  A short reading note on The Girl with the Dragon Tattoo, rated 4 out of 5 stars.
 ---
 
 

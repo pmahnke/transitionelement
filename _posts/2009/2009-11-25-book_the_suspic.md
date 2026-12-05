@@ -6,6 +6,8 @@ commentfile: 2009-11-25-book_the_suspic
 images: "/assets/images/0747596484.jpg"
 category: culture
 date: 2009-11-25 21:43:48
+excerpt: |
+  A short reading note on The Suspicions of Mr. Whicher, rated 4 out of 5 stars.
 ---
 
 

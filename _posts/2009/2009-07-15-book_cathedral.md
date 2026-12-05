@@ -6,6 +6,8 @@ commentfile: 2009-07-15-book_cathedral
 image: "/assets/images/0552773972.jpg"
 category: culture
 date: 2009-07-15 16:06:49
+excerpt: |
+  A short reading note on Cathedral of the Sea, rated 4 out of 5 stars.
 ---
 
 

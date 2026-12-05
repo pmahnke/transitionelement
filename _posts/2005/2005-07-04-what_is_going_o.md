@@ -5,6 +5,8 @@ permalink: /archives/2005/07/what_is_going_o.html
 commentfile: 2005-07-04-what_is_going_o
 category: life in the UK
 date: 2005-07-04 12:20:42
+excerpt: |
+  A strange Monday at work: three colleagues said "talk to you Tuesday" until a German colleague reminded me it was Independence Day.
 ---
 
 Today was a shock for me.

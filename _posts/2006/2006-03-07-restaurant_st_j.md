@@ -6,6 +6,8 @@ commentfile: 2006-03-07-restaurant_st_j
 image: "/assets/images/stJohnRestaurant-thumb.gif"
 category: on food & drink
 date: 2006-03-07 10:31:00
+excerpt: |
+  A special meal at St. JOHN near Smithfield Market with friends visiting from New York.
 ---
 
 Last night we were treated to a very special meal with some good friends visiting from New York. They took us to the trendy [St. JOHN](https://www.stjohnrestaurant.co.uk/) restaurant right near the Smithfield Market. When you enter the place, you are in a very informal space with a bar and bakery counter with a small set of ovens behind. The entire place is very industrial feeling with white washed walls and floors. Sort of hovering above this informal space is the restaurant, with windows looking down into the bar area and the street.

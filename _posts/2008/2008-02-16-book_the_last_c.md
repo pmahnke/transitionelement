@@ -6,6 +6,8 @@ commentfile: 2008-02-16-book_the_last_c
 image: "/assets/images/0446619078.jpg"
 category: culture
 date: 2008-02-16 21:39:28
+excerpt: |
+  A short reading note on The Last Coyote, rated 4 out of 5 stars.
 ---
 
 

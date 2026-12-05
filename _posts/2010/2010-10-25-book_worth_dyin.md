@@ -6,6 +6,8 @@ commentfile: 2010-10-25-book_worth_dyin
 image: "/assets/images/0553825488.jpg"
 category: culture
 date: 2010-10-25 11:35:03
+excerpt: |
+  A short reading note on Worth Dying For, rated 4 out of 5 stars.
 ---
 
 

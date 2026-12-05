@@ -6,6 +6,8 @@ commentfile: 2010-01-17-book_longitude
 image: "/assets/images/0007214227.jpg"
 category: culture
 date: 2010-01-17 12:16:18
+excerpt: |
+  A short reading note on Longitude, rated 4 out of 5 stars.
 ---
 
 

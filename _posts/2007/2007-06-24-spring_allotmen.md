@@ -6,6 +6,8 @@ commentfile: 2007-06-24-spring_allotmen
 image: "/assets/images/rasberries.jpg"
 category: on food & drink
 date: 2007-06-24 21:47:09
+excerpt: |
+  A slow start to the allotment year after digging out bindweed and couch grass, with the peas and early crops coming along.
 ---
 
 We got off to a slow start this year. We dug and covered and dug and covered and dug and attempted to really get out as much of the bind weed and cooch grass that we could. We left our asparagus for another year's root development. We weeded everything we could. And then planted.

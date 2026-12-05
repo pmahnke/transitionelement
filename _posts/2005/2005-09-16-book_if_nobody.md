@@ -6,6 +6,8 @@ commentfile: 2005-09-16-book_if_nobody
 image: "/assets/images/remarkable-thumb.jpg"
 category: culture
 date: 2005-09-16 18:04:28
+excerpt: |
+  If Nobody Speaks of Remarkable Things by Jon McGregor, recommended to Angela and read on a quick trip to New York; as much a poem as a novel.
 ---
 
 

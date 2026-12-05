@@ -6,6 +6,8 @@ commentfile: 2006-01-05-exhibition_chin
 image: "/assets/images/royalacad3emporers-thumb.gif"
 category: culture
 date: 2006-01-05 15:17:58
+excerpt: |
+  China: The Three Emperors (1662-1795) at the Royal Academy of Arts, which lived up to my expectations in size, range and quality.
 ---
 
 Having been to China twice and generally in love with their art and culture, I had to see this show at the Royal Academy of Arts. [China: The Three Emperors (1662-1795)](http://www.threeemperors.org.uk/) absolutely lived up to my expectations. The size, range and quality of the works was impressive. Real care was taken to preserve all the clothing, furniture and scrolls -- everything was in perfect condition.

@@ -6,6 +6,8 @@ commentfile: 2006-06-12-books_death_at
 image: "/assets/images/leon_lafenice-thumb.jpg"
 category: culture
 date: 2006-06-12 21:57:13
+excerpt: |
+  A short reading note on Death at La Fenice, rated 4½ out of 5 stars.
 ---
 
 

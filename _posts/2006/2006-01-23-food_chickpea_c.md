@@ -6,6 +6,8 @@ commentfile: 2006-01-23-food_chickpea_c
 image: "/assets/images/chickpeas.jpg"
 category: on food & drink
 date: 2006-01-23 11:48:05
+excerpt: |
+  My copy of the carrot and chickpea soup I fell in love with at Luna Piena in New York, and the recipe.
 ---
 
 Years ago, when I was consulting at Citibank, I was taken to this great little italian restaurant on 53<sup>rd</sup> (between 2<sup>nd</sup> & 3<sup>rd</sup>) called _Luna Piena_. One day as a special they had a 'Carrot & Chickpea Soup' and I immediately feel in love and copied it as best I could.

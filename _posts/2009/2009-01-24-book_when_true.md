@@ -6,6 +6,8 @@ commentfile: 2009-01-24-book_when_true
 image: "/assets/images/1841495425.jpg"
 category: culture
 date: 2009-01-24 22:13:53
+excerpt: |
+  A short reading note on When True Night Falls, rated 4 out of 5 stars.
 ---
 
 

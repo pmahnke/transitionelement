@@ -6,6 +6,8 @@ commentfile: 2008-08-07-book_the_poet
 image: "/assets/images/0446690457.jpg"
 category: culture
 date: 2008-08-07 14:45:37
+excerpt: |
+  A short reading note on The Poet, rated 4 out of 5 stars.
 ---
 
 

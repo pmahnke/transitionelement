@@ -6,6 +6,8 @@ commentfile: 2008-04-20-book_the_overlo
 image: "/assets/images/0446401307.jpg"
 category: culture
 date: 2008-04-20 21:08:50
+excerpt: |
+  A short reading note on The Overlook, rated 4 out of 5 stars.
 ---
 
 

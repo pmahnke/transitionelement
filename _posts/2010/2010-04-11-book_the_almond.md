@@ -6,6 +6,8 @@ commentfile: 2010-04-11-book_the_almond
 image: "/assets/images/0956003826.jpg"
 category: culture
 date: 2010-04-11 12:45:01
+excerpt: |
+  A short reading note on The Almond Blossom Appreciation Society, rated 4 out of 5 stars.
 ---
 
 

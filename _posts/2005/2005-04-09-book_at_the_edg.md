@@ -6,6 +6,8 @@ commentfile: 2005-04-09-book_at_the_edg
 image: "/assets/images/156164272X.01.MZZZZZZZ.jpg"
 category: culture
 date: 2005-04-09 15:43:05
+excerpt: |
+  A short reading note on At the Edge of Honor.
 ---
 
 \[<a href="https://www.amazon.com/At-Edge-Honor-Robert-Macomber/dp/1561642525" target="\_blank">US</a> | <a href="https://www.amazon.co.uk/At-Edge-Honor-Robert-Macomber/dp/1561642525/r" target="_blank">UK</a>\]

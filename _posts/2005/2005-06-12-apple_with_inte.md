@@ -6,6 +6,8 @@ commentfile: 2005-06-12-apple_with_inte
 category: on technology
 date: 2005-06-12 10:02:51
 
+excerpt: |
+  My personal dilemma over Apple's move to Intel, as owner of a dual 1GHz Power Mac Quicksilver.
 ---
 
 Well, seems everyone is weighting in on the Apple to Intel move. I thought I should relate my personal dilemma surrounding the switch.

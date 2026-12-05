@@ -6,6 +6,8 @@ commentfile: 2006-06-19-books_doctored
 image: "/assets/images/leondoctoredevidence-thumb.jpg"
 category: culture
 date: 2006-06-19 22:00:11
+excerpt: |
+  A short reading note on Doctored Evidence, rated 4 out of 5 stars.
 ---
 
 

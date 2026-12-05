@@ -6,6 +6,8 @@ commentfile: 2006-07-30-post
 image: "/assets/images/ballad_lee_cotton.jpg"
 category: culture
 date: 2006-07-30 09:26:21
+excerpt: |
+  A short reading note on The Ballad of Lee Cotton, rated 5 out of 5 stars.
 ---
 
 

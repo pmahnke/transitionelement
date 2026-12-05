@@ -6,6 +6,8 @@ commentfile: 2010-08-07-book_revelation
 image: "/assets/images/0330447106.jpg"
 category: culture
 date: 2010-08-07 15:49:37
+excerpt: |
+  A short reading note on Revelation, rated 5 out of 5 stars.
 ---
 
 

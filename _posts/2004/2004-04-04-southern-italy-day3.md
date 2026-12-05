@@ -6,6 +6,8 @@ commentfile: 2004-04-04-southern_italy_day3
 image: /assets/images/travel/2004italy/angela_trevi_wish.jpg
 category: travel
 date: 2004-04-04 12:00:00
+excerpt: |
+  Day 3 of our southern Italy and Sicily trip: a Metro ride to the sights of "modern" Rome, a near-pickpocketing, and skipping St Peter's on Easter.
 ---
 
 #### Palazzo dei Quirinale

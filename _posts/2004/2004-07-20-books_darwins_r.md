@@ -6,6 +6,8 @@ commentfile: 2004-07-20-books_darwins_r
 image: "/assets/images/0345435249.01.MZZZZZZZ.jpg"
 category: culture
 date: 2004-07-20 20:22:47
+excerpt: |
+  Darwin's Children by Greg Bear, read as the follow-up to Darwin's Radio.
 ---
 
 **Darwin's Children**

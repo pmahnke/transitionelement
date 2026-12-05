@@ -6,6 +6,8 @@ commentfile: 2005-10-30-chihuly_at_kew
 image: "/assets/images/kew_chihuli_boat.jpg"
 category: culture
 date: 2005-10-30 17:06:57
+excerpt: |
+  A night-time tour of Dale Chihuly's glass at Kew Gardens, with every piece specially lit and the garden busier than we had ever seen it.
 ---
 
 All summer Kew has had a Dale Chihuly exhibit. As we go to Kew quite often with the boys, we have seen it in bits and pieces and have been impressed the individual works and impressed by how organic many of them look and how well they fit in with Kew's displays. However tonight was something altogether more special, a night time tour of all the pieces, all specially lit. It was really magically.

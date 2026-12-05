@@ -6,6 +6,8 @@ commentfile: 2009-01-06-book_black_sun
 image: "/assets/images/1841495417.jpg"
 category: culture
 date: 2009-01-06 09:12:39
+excerpt: |
+  A short reading note on Black Sun Rising, rated 4 out of 5 stars.
 ---
 
 

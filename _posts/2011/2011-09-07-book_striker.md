@@ -7,6 +7,7 @@ image: "/assets/images/0233977929.jpg"
 category: culture
 date: 2011-09-07 15:20:25
 excerpt: |
+  A short reading note on Striker, rated 4 out of 5 stars.
 ---
 
 

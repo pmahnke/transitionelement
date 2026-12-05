@@ -6,6 +6,8 @@ commentfile: 2005-12-28-books_the_sum_o
 image: "/assets/images/0671037900.01._AA140_SCMZZZZZZZ_-thumb.jpg"
 category: culture
 date: 2005-12-28 16:13:20
+excerpt: |
+  A short reading note on The Sum of All Fears, rated 4 out of 5 stars.
 ---
 
 

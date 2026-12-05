@@ -6,6 +6,8 @@ commentfile: 2005-11-23-becoming_britis_1
 image: "/assets/images/citizenship_big.jpg"
 category: life in the UK
 date: 2005-11-23 13:50:22
+excerpt: |
+  After indefinite leave to remain, preparing for British citizenship and the "Life in the UK" test, and a surprising welcome from the Home Office website.
 ---
 
 After our fourth year in the United Kingdom, we were given our _indefinite leave to remain_ at the low low price of {-L}500, having just missed the cut-off where it was free. This year we will get to become _British Citizens_ (actually dual citizens, we are keeping the USA as well) but we are again narrowly missing the deadline to avoid taking a 45 minute test on "Life in the UK" and the "Citizenship Ceremony".

@@ -5,6 +5,8 @@ permalink: /archives/2004/02/things_i_miss_2.html
 commentfile: 2004-02-01-things_i_miss_2
 category: life in the UK
 date: 2004-02-01 21:36:42
+excerpt: |
+  What I miss from Wisconsin after two years in London, prompted by a breakfast from my brother that included Nueske's bacon.
 ---
 
 Well, in general I haven't really been missing much from the US over the last 2+ years. Really its been confined to things from Wisconsin that I used to be able to occasionally get in NYC from visitors, or specialty stores.

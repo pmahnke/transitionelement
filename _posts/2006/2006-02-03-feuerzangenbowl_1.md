@@ -5,6 +5,8 @@ permalink: /archives/2006/02/feuerzangenbowl_1.html
 commentfile: 2006-02-03-feuerzangenbowl_1
 category: on food & drink
 date: 2006-02-03 17:23:25
+excerpt: |
+  Feuerzangenbowle, the seasonal German hot red wine punch our friends Dirk and Gulin made, and how it is done.
 ---
 
 This weekend we were treated to a seasonal favourite from our good friends Dirk and Gulin.

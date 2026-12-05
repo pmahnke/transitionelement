@@ -6,6 +6,8 @@ commentfile: 2008-04-29-book_lost_light
 image: "/assets/images/0446699527.jpg"
 category: culture
 date: 2008-04-29 15:08:58
+excerpt: |
+  A short reading note on Lost Light, rated 4 out of 5 stars.
 ---
 
 

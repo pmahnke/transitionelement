@@ -6,6 +6,8 @@ commentfile: 2005-12-21-8_megapixels_of
 category: on technology
 date: 2005-12-21 12:13:44
 
+excerpt: |
+  Walking around Richmond Park with friends and trying out Dirk's new eight-megapixel SLR.
 ---
 
 |<a href="https://media.transitionelement.com/assets/images/bigRyan_stick_dirk.jpg"><img src="https://media.transitionelement.com/assets/images/bigRyan_stick_dirk-thumb.jpg" alt="Ryan Large"  /></a>|<a href="https://media.transitionelement.com/assets/images/bigRyan_stick_dirk_inset.jpg"><img src="https://media.transitionelement.com/assets/images/bigRyan_stick_dirk_inset-thumb.jpg" alt="Ryan Inset"  /></a>|

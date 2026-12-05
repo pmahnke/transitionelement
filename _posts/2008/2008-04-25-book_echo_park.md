@@ -6,6 +6,8 @@ commentfile: 2008-04-25-book_echo_park
 image: "/assets/images/0752877348.jpg"
 category: culture
 date: 2008-04-25 21:03:42
+excerpt: |
+  A short reading note on Echo Park, rated 4 out of 5 stars.
 ---
 
 

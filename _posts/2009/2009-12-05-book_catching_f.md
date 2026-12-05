@@ -6,6 +6,8 @@ commentfile: 2009-12-05-book_catching_f
 image: "/assets/images/1407109367.jpg"
 category: culture
 date: 2009-12-05 21:45:54
+excerpt: |
+  A short reading note on Catching Fire, rated 3½ out of 5 stars.
 ---
 
 

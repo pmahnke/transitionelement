@@ -6,6 +6,8 @@ commentfile: 2006-12-13-books_made_in_i
 image: "/assets/images/book_madinitaly.jpg"
 category: culture
 date: 2006-12-13 21:39:36
+excerpt: |
+  A short reading note on Made in Italy, rated 4 out of 5 stars.
 ---
 
 

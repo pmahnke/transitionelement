@@ -6,6 +6,8 @@ commentfile: 2009-03-01-book_crown_of_s
 image: "/assets/images/1841495433.jpg"
 category: culture
 date: 2009-03-01 20:57:23
+excerpt: |
+  A short reading note on Crown of Shadows, rated 4 out of 5 stars.
 ---
 
 

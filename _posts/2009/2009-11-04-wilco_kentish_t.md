@@ -6,6 +6,8 @@ commentfile: 2009-11-04-wilco_kentish_t
 image: "/assets/images/wilco_200911.jpg"
 category: culture
 date: 2009-11-04 21:57:19
+excerpt: |
+  Wilco at Kentish Town: an amazing show where Jeff Tweedy answered a call for hits with "These are the hits."
 ---
 
 Woman in crowd, "Play the hits!"

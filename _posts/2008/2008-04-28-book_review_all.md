@@ -6,6 +6,8 @@ commentfile: 2008-04-28-book_review_all
 image: "/assets/images/lee_child_covers.jpg"
 category: culture
 date: 2008-04-28 13:17:43
+excerpt: |
+  My Scholastic UK newsletter book review of all of Lee Child's Jack Reacher novels together.
 ---
 
 For this month's company newsletter I was asked to review a book I have read recently. I decided to review all of the wonderful Jack Reacher novels by Lee Child together as I honestly can't separate out all the characters and plots.

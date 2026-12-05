@@ -5,6 +5,8 @@ permalink: /archives/2004/03/the_trachtenbur.html
 commentfile: 2004-03-11-the_trachtenbur
 category: of interest
 date: 2004-03-11 08:48:01
+excerpt: |
+  The Trachtenburg Family Slideshow Players: funny pop songs, 70s clothes and a nine-year-old singer and drummer.
 ---
 
 #### Performance Art Done Right

@@ -5,6 +5,8 @@ permalink: /archives/2006/07/book_from_finla.html
 commentfile: 2006-07-30-book_from_finla
 category: culture
 date: 2006-07-30 09:33:28
+excerpt: |
+  A short reading note on From Finland with Love, rated 3 out of 5 stars.
 ---
 
 #### Suomesta, rakkaudella/From Finland with love

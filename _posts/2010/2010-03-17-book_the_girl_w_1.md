@@ -6,6 +6,8 @@ commentfile: 2010-03-17-book_the_girl_w_1
 image: "/assets/images/1906694184.jpg"
 category: culture
 date: 2010-03-17 12:30:06
+excerpt: |
+  A short reading note on The Girl Who Played with Fire, rated 4 out of 5 stars.
 ---
 
 

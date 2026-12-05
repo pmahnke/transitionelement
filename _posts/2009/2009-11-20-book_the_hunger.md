@@ -6,6 +6,8 @@ commentfile: 2009-11-20-book_the_hunger
 images: "/assets/images/0439023483.jpg"
 category: culture
 date: 2009-11-20 21:41:16
+excerpt: |
+  A short reading note on The Hunger Games, rated 4 out of 5 stars.
 ---
 
 

@@ -6,6 +6,8 @@ commentfile: 2011-06-29-book_the_fifth
 image: "/assets/images/1409118339.jpg"
 category: culture
 date: 2011-06-29 16:35:28
+excerpt: |
+  A short reading note on The Fifth Witness, rated 4 out of 5 stars.
 ---
 
 

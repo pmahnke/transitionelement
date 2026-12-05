@@ -6,6 +6,8 @@ commentfile: 2009-08-20-book_the_brass
 image: "/assets/images/0752875833.jpg"
 category: culture
 date: 2009-08-20 16:21:02
+excerpt: |
+  A short reading note on The Brass Verdict, rated 3 out of 5 stars.
 ---
 
 

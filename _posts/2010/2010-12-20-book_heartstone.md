@@ -6,6 +6,8 @@ commentfile: 2010-12-20-book_heartstone
 image: "/assets/images/023074415X.jpg"
 category: culture
 date: 2010-12-20 11:42:50
+excerpt: |
+  A short reading note on Heartstone, rated 4 out of 5 stars.
 ---
 
 

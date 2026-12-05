@@ -6,6 +6,8 @@ commentfile: 2004-03-10-london_trains_s
 image: "/assets/images/swtrains.gif"
 category: life in the UK
 date: 2004-03-10 22:19:41
+excerpt: |
+  Why I took the train to work for my first year in London, and why unreliable, expensive trains pushed me to buy a car.
 ---
 
 #### Tonight was proof again why I bought a car...

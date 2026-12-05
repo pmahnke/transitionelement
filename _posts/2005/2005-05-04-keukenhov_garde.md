@@ -6,6 +6,8 @@ commentfile: 2005-05-04-keukenhov_garde
 category: travel
 date: 2005-05-04 11:23:36
 
+excerpt: |
+  Finally getting to the Keukenhof Gardens in Holland after three years of trying; the tulips were at their peak.
 ---
 
 For three years we have been trying to get to this corner of Holland to see the tulips. All plans had been scuttled (alternate *work* holiday, missed ferry boat, etc...) But we finally made it, albeit a little late for the proper 'in the fields' season. But the Keukenhof Gardens were at their peak. What a wonderful trip.

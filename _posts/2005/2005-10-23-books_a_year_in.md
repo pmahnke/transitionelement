@@ -6,6 +6,8 @@ commentfile: 2005-10-23-books_a_year_in
 image: "/assets/images/provence-thumb.jpg"
 category: culture
 date: 2005-10-23 20:38:36
+excerpt: |
+  A Year in Provence by Peter Mayle, the first of the new generation of travel memoirs by people who move to a place.
 ---
 
 

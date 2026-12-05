@@ -6,6 +6,8 @@ commentfile: 2009-06-15-book_love_in_th
 image: "/assets/images/0307387143.jpg"
 category: culture
 date: 2009-06-15 16:02:40
+excerpt: |
+  A short reading note on Love in the Time of Cholera, rated 4 out of 5 stars.
 ---
 
 

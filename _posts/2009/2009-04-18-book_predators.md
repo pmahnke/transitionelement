@@ -6,6 +6,8 @@ commentfile: 2009-04-18-book_predators
 images: "/assets/images/0439977347.jpg"
 category: culture
 date: 2009-04-18 21:51:01
+excerpt: |
+  A short reading note on Predator's Gold, rated 5 out of 5 stars.
 ---
 
 

@@ -6,6 +6,8 @@ commentfile: 2004-09-19-books_notes_fro
 image: "/assets/images/0552997862.02._SCMZZZZZZZ_.jpg"
 category: culture
 date: 2004-09-21 17:23:35
+excerpt: |
+  A short reading note on Notes from a Big Country.
 ---
 
 \[<a href="https://www.amazon.com/Notes-Big-Country-Journey-American/dp/1784161845" target="_blank">US</a> | <a href="https://www.amazon.co.uk/Notes-Big-Country-Journey-American/dp/1784161845" target="_blank">UK</a>\]
