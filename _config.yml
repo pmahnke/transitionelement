@@ -21,8 +21,20 @@ exclude:
     - node_modules
     - check_images.pl
     - clean-up-images.pl
-    - image_resizer.pl
     - clean-up-images.sh
+    - image_resizer.pl
+    - create_mahnke_stub.py
+    - migrate_googlephotos.py
+    - comments.db
+    - orphans.txt
+    - wget.txt
+    - tomd
+    - tomd_pre.awk
+    - tomd_post.awk
+    - cspell.config.yaml
+    - header.incl
+    - footer.incl
+    - _posts_tmp
     - bin/
 
 # gems
