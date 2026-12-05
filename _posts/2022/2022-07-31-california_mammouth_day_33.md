@@ -3,6 +3,7 @@ layout: post
 title: "USA - California - Mammouth - Day 33"
 permalink: /archives/2022/07/2022-07-31-california_mammouth_day_33.html
 commentfile: 2022-07-31-california_mammouth_day_33
+date: 2022-07-31 12:00:00
 category: travel
 excerpt: |
   Today was spent preparing for the JMT.

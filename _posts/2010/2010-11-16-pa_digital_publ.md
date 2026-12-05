@@ -31,7 +31,7 @@ Now there is an explosion of library users with modern e-book devices. The entir
 
 <img alt="wikipedia.png" src="https://media.transitionelement.com/assets/images/wikipedia.png"  alt="from wikipedia"/>
 
-<em><a href="https://media.transitionelement.com/assets/images/Comparison_of_e-book_readers">wikipedia's page on e-readers</a></em>
+<em><a href="https://en.wikipedia.org/wiki/Comparison_of_e-book_readers">wikipedia's page on e-readers</a></em>
 
 However, clearly people want to get e-books from libraries and libraries want to be able to provide them.
 

@@ -30,13 +30,13 @@ I like the vibrant red, orange, blue and green icons, but I think it doesn't wor
 
 First of all, there is no 'home' or 'overview' button/link. You have to click on the logo to get there. I think you should have one.
 
-<a href="https://media.transitionelement.com/assets/images/mm_visitor_overview.jpg"><img src="https://media.transitionelement.com/assets/images/mm_visitor_overview-thumb.gif"   alt="horizontal layout"  /></a>
+<img src="https://media.transitionelement.com/assets/images/mm_visitor_overview-thumb.gif"   alt="horizontal layout"  />
 
 The bigger issue I have is that while I love the horizontal overview on the home page, I think that the individual overview pages change too much to vertical. I would recommend making the homepage vertical as well and leaving the larger buttons up on the left, so that clicking on an individual overview 'opens' up the other options for that page and changed the main content. This would effectively give you 5 main pages (Overview, Visitor Overview, Links Overview, Comments Overview, Posts Overview) that could all borrow the same template and layout.
 
 ### Calls to Action
 
-<a href="https://media.transitionelement.com/assets/images/mm_cta.jpg"><img src="https://media.transitionelement.com/assets/images/mm_cta-thumb.gif"   alt="Calls to Action"  /></a>
+<img src="https://media.transitionelement.com/assets/images/mm_cta-thumb.gif"   alt="Calls to Action"  />
 
 I am referring to the links at the bottom of the overviews (eg "People come to your blog in lots of ways. Learn how you can grow the number of visitors.")... I think these should be set out from the page more. Perhaps in a shaded box.
 
@@ -72,7 +72,7 @@ Example:
 
 "Local links" could be either "St Margaret's Estate Residents Association : Local links" or even "www.smera.freeserve.co.uk : Local links"
 
-<a href="https://media.transitionelement.com/assets/images/mm_links.jpg"><img src="https://media.transitionelement.com/assets/images/mm_links-thumb.gif" alt="link lists"  /></a>
+<img src="https://media.transitionelement.com/assets/images/mm_links-thumb.gif" alt="link lists"  />
 
 ### Link Lists
 
@@ -90,7 +90,7 @@ This isn't too obvious what it is from the Icon... perhaps just a simple "Links 
 
 ### Link, Comment, Post Sub Pages
 
-<a href="https://media.transitionelement.com/assets/images/mm_post_title.jpg"><img src="https://media.transitionelement.com/assets/images/mm_post_title-thumb.gif"   alt="post titles"  /></a>
+<img src="https://media.transitionelement.com/assets/images/mm_post_title-thumb.gif"   alt="post titles"  />
 
 I love these pages, but I think the layout should be better. I see the name of the page appears in the left, under the main icon, but it could be clearer in the main content section.
 
