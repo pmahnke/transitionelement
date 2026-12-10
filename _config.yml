@@ -32,8 +32,6 @@ exclude:
     - tomd_pre.awk
     - tomd_post.awk
     - cspell.config.yaml
-    - header.incl
-    - footer.incl
     - _posts_tmp
     - bin/
 
